@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables (API keys!)
+.env
+
+# Database (kullanıcı verisi, repoya gerek yok)
+feedback.db
+
+# OS
+.DS_Store
